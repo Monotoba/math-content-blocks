@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "mcb/math",
+  "version": "1.0.0",
+  "title": "Math Formula",
+  "category": "text",
+  "icon": "editor-code",
+  "description": "Render TeX/LaTeX, AsciiMath, or MathML as accessible math.",
+  "keywords": ["math", "latex", "tex", "asciimath", "mathml", "formula", "equation"],
+  "textdomain": "math-content-blocks",
+  "attributes": {
+    "source": {
+      "type": "string",
+      "default": "\\\\frac{-b \\\\pm \\\\sqrt{b^2 - 4ac}}{2a}"
+    },
+    "inputFormat": {
+      "type": "string",
+      "default": "tex"
+    },
+    "displayMode": {
+      "type": "boolean",
+      "default": true
+    },
+    "enableVariableColors": {
+      "type": "boolean",
+      "default": false
+    },
+    "variableColors": {
+      "type": "string",
+      "default": "x = #d32f2f\ny = #1976d2"
+    },
+    "caption": {
+      "type": "string",
+      "default": ""
+    },
+    "showSource": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"]
+  },
+  "editorScript": "file:./editor.js",
+  "editorStyle": "mcb-math-editor-style",
+  "style": "mcb-math-style"
+}

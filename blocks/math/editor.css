@@ -1,0 +1,36 @@
+.mcb-math-editor-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(260px, 1fr);
+  gap: 1rem;
+}
+
+.mcb-math-editor-source textarea {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+.mcb-math-editor-output {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 0.75rem;
+  background: #fff;
+}
+
+.mcb-math-editor-preview-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.mcb-math-editor-preview {
+  min-height: 4rem;
+}
+
+.block-editor-block-inspector .components-panel__body .components-button + .components-button {
+  margin-left: 0.4rem;
+}
+
+@media (max-width: 900px) {
+  .mcb-math-editor-grid {
+    grid-template-columns: 1fr;
+  }
+}
