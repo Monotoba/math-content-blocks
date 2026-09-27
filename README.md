@@ -1,12 +1,13 @@
 # Math Content Blocks
 
+[![Tests](https://github.com/Monotoba/math-content-blocks/actions/workflows/test.yml/badge.svg)](https://github.com/Monotoba/math-content-blocks/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![WordPress Plugin: Compatible with 6.7+](https://img.shields.io/badge/WordPress-6.7%2B-blue.svg)](https://wordpress.org)
 [![PHP: 7.4+](https://img.shields.io/badge/PHP-7.4%2B-blue.svg)](https://www.php.net)
 
 A WordPress plugin that adds a Math Formula block for rendering mathematical equations using MathJax.
 
-**Works standalone or as part of the cohesive trio:** [Markdown Importer](../markdown-importer-blocks/markdown-importer-blocks#readme) + [Code Content Blocks](../code-content-blocks#readme) + **Math Content Blocks**. See [Mermaid Content Blocks](../mermaid-content-blocks#readme) for diagram support.
+**Works standalone or as part of the cohesive trio:** [Markdown Importer](https://github.com/Monotoba/markdown-importer-blocks) + [Code Content Blocks](https://github.com/Monotoba/code-content-blocks) + **Math Content Blocks**. See [Mermaid Content Blocks](https://github.com/Monotoba/Mermaid-WP-Block) for diagram support.
 
 ## Features
 
@@ -149,7 +150,7 @@ The slope, intercept, variable, and result each appear in their assigned color.
 
 ## Features When Used with Markdown Importer
 
-When activated alongside [Markdown Importer Blocks](../markdown-importer-blocks/markdown-importer-blocks#readme):
+When activated alongside [Markdown Importer Blocks](https://github.com/Monotoba/markdown-importer-blocks):
 
 - Inline TeX delimiters (`$...$` or `\(...\)`) automatically render with color rules
 - Display TeX delimiters (`$$...$$` or `\[...\]`) render as block formulas
@@ -165,10 +166,10 @@ When activated alongside [Markdown Importer Blocks](../markdown-importer-blocks/
 
 ## Content Security Policy
 
-The plugin loads MathJax from cdnjs:
+The plugin loads MathJax from jsDelivr, using the latest available MathJax 4 release:
 
 ```
-https://cdnjs.cloudflare.com/ajax/libs/mathjax/4.x.x/es5/tex-mml-chtml.min.js
+https://cdn.jsdelivr.net/npm/mathjax@4/startup.js
 ```
 
 ### CSP Configuration
@@ -176,7 +177,7 @@ https://cdnjs.cloudflare.com/ajax/libs/mathjax/4.x.x/es5/tex-mml-chtml.min.js
 If your WordPress site has a restrictive Content Security Policy (CSP), allow these sources:
 
 ```
-script-src 'self' https://cdnjs.cloudflare.com
+script-src 'self' https://cdn.jsdelivr.net
 ```
 
 Alternatively, bundle MathJax locally and modify the `mcb_register_block()` function in `math-content-blocks.php`.
@@ -189,7 +190,7 @@ Alternatively, bundle MathJax locally and modify the `mcb_register_block()` func
 - **Format Validation** – Only valid TeX, AsciiMath, and MathML are processed
 - **KSES Filtering** – MathML is sanitized before rendering
 - **No Code Execution** – Math is rendered only, never executed
-- **Pinned Library Version** – Uses MathJax 4, not a floating tag
+- **Major-Version Constraint** – Uses MathJax 4; the CDN URL may resolve to newer 4.x releases
 - **Color Filtering** – Variable color values are validated and sanitized
 
 ### Important Notes
@@ -246,13 +247,13 @@ For issues, feature requests, or questions:
 
 - Plugin author: Monotoba
 - Uses [MathJax](https://www.mathjax.org/) for mathematical rendering
-- Distributed via cdnjs CDN
+- Distributed via jsDelivr CDN
 
 ## Related Plugins
 
-- **[Markdown Importer Blocks](../markdown-importer-blocks/markdown-importer-blocks#readme)** – Import Markdown and delegate code/math/diagrams to specialized plugins
-- **[Code Content Blocks](../code-content-blocks#readme)** – Syntax-highlighted code blocks with 80+ languages
-- **[Mermaid Content Blocks](../mermaid-content-blocks#readme)** – Create diagrams and flowcharts
+- **[Markdown Importer Blocks](https://github.com/Monotoba/markdown-importer-blocks)** – Import Markdown and delegate code/math/diagrams to specialized plugins
+- **[Code Content Blocks](https://github.com/Monotoba/code-content-blocks)** – Syntax-highlighted code blocks with 80+ languages
+- **[Mermaid Content Blocks](https://github.com/Monotoba/Mermaid-WP-Block)** – Create diagrams and flowcharts
 
 Use all four plugins together for a complete content creation system, or use Math Content Blocks standalone.
 
