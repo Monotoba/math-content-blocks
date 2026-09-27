@@ -5,8 +5,8 @@ Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 7.4
 Stable tag: 1.0.0
-License: MIT
-License URI: https://opensource.org/license/mit/
+License: BSD-2-Clause
+License URI: https://opensource.org/license/bsd-2-clause
 
 Adds a Math Formula block that renders TeX/LaTeX, AsciiMath, and MathML using MathJax.
 

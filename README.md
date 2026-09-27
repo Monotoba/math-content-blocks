@@ -1,7 +1,7 @@
 # Math Content Blocks
 
 [![Tests](https://github.com/Monotoba/math-content-blocks/actions/workflows/test.yml/badge.svg)](https://github.com/Monotoba/math-content-blocks/actions/workflows/test.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: BSD 2-Clause](https://img.shields.io/badge/License-BSD_2--Clause-blue.svg)](LICENSE)
 [![WordPress Plugin: Compatible with 6.7+](https://img.shields.io/badge/WordPress-6.7%2B-blue.svg)](https://wordpress.org)
 [![PHP: 7.4+](https://img.shields.io/badge/PHP-7.4%2B-blue.svg)](https://www.php.net)
 
@@ -233,9 +233,13 @@ This project follows [Semantic Versioning](https://semver.org/):
 - **MINOR** – Backward-compatible new features
 - **PATCH** – Bug fixes and security patches
 
+### Building an installable ZIP
+
+Run `python3 tools/build-release.py` from the repository root to create `dist/math-content-blocks-VERSION.zip`. The archive contains one top-level `math-content-blocks/` directory for **Plugins > Add New > Upload Plugin**. Run `python3 tests/test-package.py` to check its contents, reproducibility, and matching version declarations. A `vVERSION` tag runs the release workflow, which tests the source and attaches the ZIP to its GitHub release.
+
 ## License
 
-This project is licensed under the [MIT License](LICENSE) – see the LICENSE file for details.
+This project is licensed under the [BSD 2-Clause License](LICENSE), which requires preservation of copyright and license notices in redistributed copies.
 
 ## Support
 

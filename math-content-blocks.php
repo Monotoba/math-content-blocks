@@ -6,8 +6,8 @@
  * Requires at least: 6.7
  * Requires PHP: 7.4
  * Author: Randall Morgan and OpenAI
- * License: MIT
- * License URI: https://opensource.org/license/mit/
+ * License: BSD-2-Clause
+ * License URI: https://opensource.org/license/bsd-2-clause
  * Text Domain: math-content-blocks
  *
  * @package MathContentBlocks

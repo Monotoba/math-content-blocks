@@ -30,3 +30,8 @@ jobs:
 
       - name: Validate documentation links and CDN guidance
         run: bash tests/test-doc-links.sh
+
+      - name: Validate license and package
+        run: |
+          bash tests/test-license.sh
+          python3 tests/test-package.py
